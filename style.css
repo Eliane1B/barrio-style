@@ -1,0 +1,228 @@
+/* --- IMPORTAÇÃO DA FONTE ESTILO GRAFITE --- */
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Sedgwick+Ave&family=Montserrat:wght@400;700&display=swap');
+
+/* --- RESETS E VARIÁVEIS DE COR --- */
+:root {
+  --bg-black: #0d0d0d;
+  --card-black: #171717;
+  --green-accent: #00ff66;
+  --green-dark: #008f39;
+  --red-accent: #ff2a2a;
+  --red-dark: #990000;
+  --text-white: #f5f5f5;
+  --text-muted: #a0a0a0;
+  
+  /* Fontes */
+  --font-graffiti: 'Permanent Marker', cursive, sans-serif;
+  --font-body: 'Montserrat', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-black);
+  color: var(--text-white);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+/* --- CABEÇALHO / NAVBAR --- */
+header {
+  background-color: #000;
+  border-bottom: 3px solid var(--green-accent);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-family: var(--font-graffiti);
+  font-size: 2.2rem;
+  letter-spacing: 3px;
+  color: var(--text-white);
+  text-transform: uppercase;
+}
+
+.logo span {
+  color: var(--red-accent);
+}
+
+nav a {
+  font-family: var(--font-graffiti);
+  color: var(--text-white);
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--green-accent);
+}
+
+.cart-btn {
+  font-family: var(--font-graffiti);
+  background-color: var(--red-accent);
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.cart-btn:hover {
+  background-color: var(--red-dark);
+}
+
+/* --- HERO SECTION --- */
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)),
+              repeating-linear-gradient(45deg, #111 0px, #111 10px, #000 10px, #000 20px);
+  text-align: center;
+  padding: 5rem 1rem;
+  border-bottom: 3px solid var(--red-accent);
+}
+
+.hero h1 {
+  font-family: var(--font-graffiti);
+  font-size: 4rem;
+  color: var(--green-accent);
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  text-shadow: 3px 3px var(--red-dark);
+  letter-spacing: 2px;
+}
+
+.hero p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+}
+
+/* --- VITRINE DE PRODUTOS --- */
+.catalog {
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+}
+
+.section-title {
+  font-family: var(--font-graffiti);
+  font-size: 2.5rem;
+  color: var(--red-accent);
+  text-transform: uppercase;
+  border-left: 5px solid var(--green-accent);
+  padding-left: 12px;
+  margin-bottom: 2rem;
+  letter-spacing: 1px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background-color: var(--card-black);
+  border: 1px solid #333;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--green-accent);
+}
+
+.card-img {
+  width: 100%;
+  height: 250px;
+  background-color: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+  font-size: 3rem;
+  border-bottom: 2px solid var(--red-accent);
+}
+
+.card-info {
+  padding: 1.2rem;
+}
+
+.card-title {
+  font-family: var(--font-graffiti);
+  font-size: 1.4rem;
+  color: var(--text-white);
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card-price {
+  font-family: var(--font-graffiti);
+  color: var(--green-accent);
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.buy-btn {
+  font-family: var(--font-graffiti);
+  width: 100%;
+  background-color: var(--green-dark);
+  color: #fff;
+  border: none;
+  padding: 0.8rem;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+}
+
+.buy-btn:hover {
+  background-color: var(--green-accent);
+  color: #000;
+}
+
+/* --- RODAPÉ --- */
+footer {
+  background-color: #000;
+  border-top: 3px solid var(--green-accent);
+  text-align: center;
+  padding: 2rem;
+  margin-top: 4rem;
+  color: var(--text-muted);
+}
+
+/* NOTIFICAÇÃO TOAST */
+.toast {
+  font-family: var(--font-graffiti);
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: var(--green-accent);
+  color: #000;
+  padding: 1rem 1.5rem;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  display: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  z-index: 200;
+}
