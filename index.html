@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barrio Style | Cholo Streetwear</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">BARRIO <span>STYLE</span></div>
+    <nav>
+      <a href="#produtos">Coleção</a>
+      <a href="#sobre">Estilo</a>
+    </nav>
+    <button class="cart-btn" onclick="openCart()">
+      Carrinho (<span id="cart-count">0</span>)
+    </button>
+  </header>
+
+  <section class="hero">
+    <h1>BARRIO STREETWEAR</h1>
+    <p>O autêntico estilo cholo urbano: Camisas xadrez oversize, calças baggy, bandanas e vestuário de atitude.</p>
+  </section>
+
+  <main class="catalog" id="produtos">
+    <h2 class="section-title">Lançamentos da Periferia</h2>
+    <div class="grid" id="product-grid">
+      </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 BARRIO STYLE - Todos os direitos reservados.</p>
+  </footer>
+
+  <div class="toast" id="toast">Item adicionado ao carrinho!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
